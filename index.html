@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Adventure Begins ❤️</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div id="game-screen">
+        <h1>❤️ Tomorrow's Mystery ❤️</h1>
+
+        <div class="progress">
+            Level <span id="level-number">1</span> / 4
+        </div>
+
+        <div class="clue-box">
+            <h2>Clue</h2>
+            <p id="clue-text"></p>
+        </div>
+
+        <div id="board"></div>
+
+        <input
+            id="guess-input"
+            type="text"
+            maxlength="5"
+            autocomplete="off"
+            placeholder="Enter 5-letter word"
+        >
+
+        <button id="guess-btn">Guess</button>
+
+        <p id="message"></p>
+    </div>
+
+    <div id="final-screen" class="hidden">
+        <h1>❤️ You Did It ❤️</h1>
+
+        <p class="final-text">
+            Every clue led here.
+        </p>
+
+        <p class="final-text">
+            Every Wordle was a step closer to this moment. The letters for this 3 months are : 
+        </p>
+
+        <p class="final-text">
+            U N O 
+        </p>
+
+        <p class="final-love">
+            Love you babbay  ❤️
+        </p>
+    </div>
+
+</div>
+
+<script src="index.js"></script>
+</body>
+</html>

@@ -1,19 +1,19 @@
 const levels = [
 {
-    answer: "SMILE",
-    clue: "Something I always hope to MAKE YOU."
+    answer: "CHAIR",
+    clue: " You got this you smart "
 },
 {
-    answer: "HOUSE",
-    clue: "What the next level is about."
+    answer: "COZEY",
+    clue: "Babbay is very _____"
 },
 {
-    answer: "DREAM",
-    clue: "Something we keep building together."
+    answer: "CREAM",
+    clue: "Murakami"
 },
 {
-    answer: "PORCH",
-    clue: "The most important place in this reality I have chosen."
+    answer: "SPOKE",
+    clue: " Whenever she spoke his eyes gleamed with enthusiams "
 }
 ];
 
